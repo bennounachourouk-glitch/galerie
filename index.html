@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>My Accessible Photo Gallery</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js"></script>
+</head>
+<body onload="addTabFocus()">
+  <main>
+    <h1>My Accessible Photo Gallery</h1>
+
+    <div id="image">Hover over or focus on an image below to display it here.</div>
+
+    <div class="gallery">
+      <img class="preview" src="photo1.jpg" alt="Snowy mountains and pine trees at sunset"
+           onmouseover="upDate(this)" onmouseleave="unDo()" onfocus="upDate(this)" onblur="unDo()">
+      <img class="preview" src="photo2.jpg" alt="Palm tree on a sandy beach with a turquoise sea"
+           onmouseover="upDate(this)" onmouseleave="unDo()" onfocus="upDate(this)" onblur="unDo()">
+      <img class="preview" src="photo3.jpg" alt="Dirt path winding through a green forest"
+           onmouseover="upDate(this)" onmouseleave="unDo()" onfocus="upDate(this)" onblur="unDo()">
+      <img class="preview" src="photo4.jpg" alt="Orange sand dunes and small bushes under a blue sky"
+           onmouseover="upDate(this)" onmouseleave="unDo()" onfocus="upDate(this)" onblur="unDo()">
+      <img class="preview" src="photo5.jpg" alt="Dubai skyline at night with the Burj Khalifa reflected on the water"
+           onmouseover="upDate(this)" onmouseleave="unDo()" onfocus="upDate(this)" onblur="unDo()">
+      <img class="preview" src="photo6.jpg" alt="Orange cat sleeping curled up on a grey sofa"
+           onmouseover="upDate(this)" onmouseleave="unDo()" onfocus="upDate(this)" onblur="unDo()">
+    </div>
+  </main>
+</body>
+</html>
